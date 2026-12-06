@@ -1,4 +1,4 @@
-# V's Bites: Food Ordering App
+# VS Bites: Food Ordering App
 
 A Flutter app for ordering food on campus. Pick a dish, choose your add-ons, and
 pay with cash or card.
