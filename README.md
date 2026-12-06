@@ -1,18 +1,35 @@
-# VS Bites: Food Ordering App
+<div align="center">
 
-A Flutter app for ordering food on campus. Pick a dish, choose your add-ons, and
-pay with cash or card.
+<img src=".github/readme/badge.webp" alt="VS Bites logo" width="96">
 
-Built by [Benjamin Narh](https://github.com/NarhAyiku).
+# VS Bites
 
-## Features
+**Campus food, a few taps away.**
 
-- **Phone sign-in** with a one-time code
-- **Menu** in five categories: Local, Continental, Salads, Sides and Drinks, priced in cedis
-- **Add-ons** for each dish
-- **Cart** with quantities and a running total
-- **Cash or card** at checkout. Card payments use Stripe in test mode
-- **Order history**
+<br>
+
+<img src=".github/readme/steps.webp" alt="Pick a dish, choose add-ons, pay cash or card, see your orders" width="100%">
+
+</div>
+
+## From craving to checkout
+
+VS Bites is a phone app for ordering food on campus. Sign in with your phone number, pick a dish, add the extras you like, and see the total in cedis before you pay.
+
+## On the menu
+
+Local favourites, continental dishes, salads, sides and drinks.
+
+This is a prototype, so it isn't taking real orders yet.
+
+**Built with** Flutter, Firebase and Stripe.
+
+<br>
+
+<details>
+<summary><b>Under the hood</b> (for developers)</summary>
+
+<br>
 
 ### Started, not connected yet
 
@@ -70,14 +87,8 @@ backend that handles sign-in codes, orders and payments.
 - [ ] Connect search, favourites, delivery progress and the admin dashboard
 - [ ] Notify customers when an order's status changes
 
-## Author
-
-**Benjamin Narh**, AI and software engineer in Accra, Ghana
-
-- Portfolio: [benjamin-dev-pink.vercel.app](https://benjamin-dev-pink.vercel.app)
-- GitHub: [@NarhAyiku](https://github.com/NarhAyiku)
-- LinkedIn: [benjamin-narh-064420356](https://www.linkedin.com/in/benjamin-narh-064420356)
-
 ## License
 
 MIT
+
+</details>
