@@ -1,30 +1,25 @@
-<div align="center">
+<p align="center"><img src=".github/readme/badge.webp" alt="VS Bites logo" width="180"></p>
 
-<img src=".github/readme/badge.webp" alt="VS Bites logo" width="96">
+<h3 align="center">Campus food, a few taps away.</h3>
 
-# VS Bites
+<table>
+<tr>
+<td align="center"><img src=".github/readme/jollof.webp" alt="Jollof rice" width="170"><br><b>Jollof</b></td>
+<td align="center"><img src=".github/readme/kenkey.webp" alt="Kenkey with fried fish" width="170"><br><b>Kenkey</b></td>
+<td align="center"><img src=".github/readme/fufu.webp" alt="Fufu in light soup" width="170"><br><b>Fufu</b></td>
+<td align="center"><img src=".github/readme/burger.webp" alt="Burger" width="170"><br><b>Burger</b></td>
+</tr>
+</table>
 
-**Campus food, a few taps away.**
+<p align="center">Local favourites · Continental · Salads · Sides · Drinks</p>
 
-<br>
+## How ordering works
 
 <img src=".github/readme/steps.webp" alt="Pick a dish, choose add-ons, pay cash or card, see your orders" width="100%">
 
-</div>
+Sign in with your phone number, add the extras you like, and see the total in cedis before you pay.
 
-## From craving to checkout
-
-VS Bites is a phone app for ordering food on campus. Sign in with your phone number, pick a dish, add the extras you like, and see the total in cedis before you pay.
-
-## On the menu
-
-Local favourites, continental dishes, salads, sides and drinks.
-
-This is a prototype, so it isn't taking real orders yet.
-
-**Built with** Flutter, Firebase and Stripe.
-
-<br>
+> **A prototype.** VS Bites is a working app for phones, but it isn't taking real orders yet.
 
 <details>
 <summary><b>Under the hood</b> (for developers)</summary>
